@@ -10,7 +10,7 @@
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit",
-    "test": "tsx --test src/tests/businessEngine.test.ts src/tests/whapiIntegration.test.ts src/tests/firestoreRules.test.ts"
+    "test": "tsx --test src/tests/businessEngine.test.ts src/tests/whapiIntegration.test.ts src/tests/firestoreRules.test.ts src/tests/writeSafety.test.ts src/tests/workspaceSession.test.ts"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",
